@@ -6,7 +6,7 @@ MODEL = model199
 
 # Fortran compiler 
 FC               = mpiifort
-FFLAGS          := $(FFLAGS) -O3 -mcmodel=medium  -diag-disable=8889 -xHost -align array64byte -funroll-loops -fp-model consistent
+FFLAGS          := $(FFLAGS) -O3 -mcmodel=medium  -diag-disable=8889 -xHost -align array64byte -funroll-loops 
 CC = mpiicx
 CXX = mpiicpx
 ifeq ($(UNIT_TESTS),1)
